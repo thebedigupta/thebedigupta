@@ -53,110 +53,14 @@ Tools         Git · GitHub · AWS EC2 · VS Code
 ## ⏱️ This week I coded
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-199%20hrs%2019%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-16%20hrs%2022%20mins-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 21.1 kB Used in GitHub's Storage 
- > 
-> 🏆 1,045 Contributions in the Year 2026
- > 
-> 💼 Opted to Hire
- > 
-> 📜 12 Public Repositories 
- > 
-> 🔑 10 Private Repositories 
- > 
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning                576 commits         ████████░░░░░░░░░░░░░░░░░   33.45 % 
-🌆 Daytime                203 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.79 % 
-🌃 Evening                829 commits         ████████████░░░░░░░░░░░░░   48.14 % 
-🌙 Night                  114 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
-```
-📅 **I'm Most Productive on Monday** 
-
-```text
-Monday                   415 commits         ██████░░░░░░░░░░░░░░░░░░░   24.10 % 
-Tuesday                  237 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.76 % 
-Wednesday                280 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.26 % 
-Thursday                 291 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.90 % 
-Friday                   149 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.65 % 
-Saturday                 125 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.26 % 
-Sunday                   225 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
+```txt
+TypeScript   42 mins               ██████████████████▒░░░░░░   72.69 %
+Bash         8 mins                ███▓░░░░░░░░░░░░░░░░░░░░░   15.19 %
+Markdown     6 mins                ███░░░░░░░░░░░░░░░░░░░░░░   11.55 %
+JSON         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 %
 ```
 
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Kolkata
-
-💬 Programming Languages: 
-TypeScript               5 hrs 39 mins       ███████████████████████░░   92.49 % 
-Markdown                 15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.19 % 
-JSON                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
-Git Config               4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
-Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
-
-🔥 Editors: 
-VS Code                  5 hrs 40 mins       ███████████████████████░░   93.43 % 
-Antigravity Desktop      23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.57 % 
-
-🐱‍💻 Projects: 
-sa-web-app               5 hrs 46 mins       ████████████████████████░   95.04 % 
-qa_learning_journal      15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.22 % 
-sanatan-api-automation   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
-
-💻 Operating System: 
-Linux                    6 hrs 4 mins        █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 1 hr 41 mins (27.81%)
-
-✍️ 0 lines written by AI, 376 lines written by hand (0.0% AI-written)
-
-🔤 72,534 Input Tokens, 2,513 Output Tokens
-
-💵 $0.16 Estimated AI Cost This Week
-
-🧠 5 AI Sessions, 64 AI Prompts
-
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 123 characters per prompt
-🔁 Iterative Prompter — average 13 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
-```
-
-**I Mostly Code in TypeScript** 
-
-```text
-TypeScript               5 repos             ██████████░░░░░░░░░░░░░░░   41.67 % 
-JavaScript               3 repos             ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
-EJS                      2 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
-HTML                     1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
-CSS                      1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
-```
-
-
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/thebedigupta/thebedigupta/main/assets/bar_graph.png)
-
-
- Last Updated on 01/11/2026 05:28:42 UTC
 <!--END_SECTION:waka-->
 
 ---
