@@ -55,11 +55,11 @@ Tools         Git · GitHub · AWS EC2 · VS Code
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript   1 hr 11 mins          ██████████████████████░░░   88.31 %
-JavaScript   5 mins                █▓░░░░░░░░░░░░░░░░░░░░░░░   06.45 %
-Bash         2 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.03 %
-Git Config   1 min                 ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.56 %
-TSConfig     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 %
+TypeScript   1 hr 12 mins          ██████████████████████░░░   87.87 %
+JavaScript   5 mins                █▓░░░░░░░░░░░░░░░░░░░░░░░   06.33 %
+Bash         2 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.97 %
+Git Config   1 min                 ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.53 %
+JSON         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 %
 ```
 
 <!--END_SECTION:waka-->
