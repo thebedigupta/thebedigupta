@@ -71,8 +71,7 @@ JSON         0 secs                ░░░░░░░░░░░░░░░
 <summary><img src="assets/ep-posts.svg" alt="GET /posts" width="96%"/></summary>
 
 <ul>
-<!-- BLOG-POST-LIST:START -->
-<li><a href="https://bedigupta.hashnode.dev/hacktoberfest2024-experience">📝 The Hacktoberfest Experience: Code, Collaborate, Celebrate!</a></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://bedigupta.hashnode.dev/hacktoberfest2024-experience">📝 The Hacktoberfest Experience: Code, Collaborate, Celebrate!</a></li>
 <li><a href="https://bedigupta.hashnode.dev/ubuntu-package-management-made-easy-install-and-remove-anything">📝 Ubuntu Package Management Made Easy: Install and Remove Anything</a></li>
 <li><a href="https://bedigupta.hashnode.dev/git-github-essentials-part-1-the-foundation">📝 Git &amp; GitHub Essentials: Part 1 - The Foundation</a></li>
 <li><a href="https://bedigupta.hashnode.dev/mastering-html-in-just-one-week-my-journey-to-proficiency">📝 Mastering HTML in Just One Week: My Journey to Proficiency!</a></li>
