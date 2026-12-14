@@ -70,11 +70,10 @@ JSON         0 secs                ░░░░░░░░░░░░░░░
 <details open>
 <summary><img src="assets/ep-posts.svg" alt="GET /posts" width="96%"/></summary>
 
-<!-- BLOG-POST-LIST:START -->
-- 📝 [The Hacktoberfest experience: code, collaborate, celebrate](https://bedigupta.hashnode.dev/hacktoberfest2024-experience)
-- 📝 [Ubuntu package management made easy](https://bedigupta.hashnode.dev/ubuntu-package-management-made-easy-install-and-remove-anything)
-- 📝 [Git and GitHub essentials, part 1: the foundation](https://bedigupta.hashnode.dev/git-github-essentials-part-1-the-foundation)
-- 📝 [Mastering HTML in one week: my journey](https://bedigupta.hashnode.dev/mastering-html-in-just-one-week-my-journey-to-proficiency)
+<!-- BLOG-POST-LIST:START -->- 📝 [The Hacktoberfest Experience: Code, Collaborate, Celebrate!](https://bedigupta.hashnode.dev/hacktoberfest2024-experience)
+- 📝 [Ubuntu Package Management Made Easy: Install and Remove Anything](https://bedigupta.hashnode.dev/ubuntu-package-management-made-easy-install-and-remove-anything)
+- 📝 [Git &amp; GitHub Essentials: Part 1 - The Foundation](https://bedigupta.hashnode.dev/git-github-essentials-part-1-the-foundation)
+- 📝 [Mastering HTML in Just One Week: My Journey to Proficiency!](https://bedigupta.hashnode.dev/mastering-html-in-just-one-week-my-journey-to-proficiency)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>`Cache-Control: refreshed every 6 hours` · <a href="https://bedigupta.hashnode.dev">all posts</a></sub>
