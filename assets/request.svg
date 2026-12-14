@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-label="GET /v1/me returns 200 OK: Bedi Gupta, SDET, tests with Playwright and TypeScript, builds with Node.js, Express and PostgreSQL. Build it, then break it on purpose.">
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#d9cfbd"/></pattern>
+    <style>
+      .ui{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .mono{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+      .k{fill:#7a3e9d}.s{fill:#1f7a4d}.p{fill:#8a8070}.n{fill:#c2410c}
+      .ln{opacity:0;animation:type .35s steps(12) forwards}
+      .l1{animation-delay:.9s}.l2{animation-delay:1.2s}.l3{animation-delay:1.5s}.l4{animation-delay:1.8s}.l5{animation-delay:2.1s}
+      .l6{animation-delay:2.4s}.l7{animation-delay:2.7s}.l8{animation-delay:3.0s}.l9{animation-delay:3.3s}
+      .ok{opacity:0;animation:pop .4s ease .6s forwards}
+      .stamp{opacity:0;transform-origin:770px 230px;animation:stamp .5s cubic-bezier(.2,1.6,.4,1) 3.8s forwards}
+      .cur{animation:blink 1s steps(1) infinite}
+      @keyframes type{from{opacity:0;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+      @keyframes pop{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+      @keyframes stamp{0%{opacity:0;transform:rotate(-14deg) scale(1.6)}100%{opacity:.92;transform:rotate(-14deg) scale(1)}}
+      @keyframes blink{50%{opacity:0}}
+      @media (prefers-reduced-motion:reduce){.ln,.ok,.stamp{opacity:1;animation:none}.stamp{transform:rotate(-14deg)}.cur{animation:none}}
+    </style>
+  </defs>
+  <rect width="900" height="340" rx="16" fill="#f6f1e7"/>
+  <rect width="900" height="340" rx="16" fill="url(#dots)" opacity=".7"/>
+  <rect x="1" y="1" width="898" height="338" rx="16" fill="none" stroke="#1b1b1b" stroke-width="2"/>
+
+  <!-- request bar -->
+  <g transform="translate(28,26)">
+    <rect width="844" height="48" rx="10" fill="#fffdf8" stroke="#1b1b1b" stroke-width="2"/>
+    <rect x="8" y="8" width="62" height="32" rx="7" fill="#ff5a1f"/>
+    <text x="39" y="29.5" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#fff">GET</text>
+    <text x="86" y="30" class="mono" font-size="17" fill="#1b1b1b">/v1/me</text>
+    <g class="ok"><rect x="664" y="10" width="92" height="28" rx="14" fill="#dff3e6" stroke="#1f7a4d"/><text x="710" y="29" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#1f7a4d">200 OK</text>
+    <text x="830" y="29" text-anchor="end" class="mono" font-size="13" fill="#8a8070">42 ms</text></g>
+  </g>
+
+  <!-- json body -->
+  <g transform="translate(48,108)" class="mono" font-size="16.5">
+    <text y="0" class="ln l1 p">{</text>
+    <text y="26" class="ln l2"><tspan dx="22" class="k">"name"</tspan><tspan class="p">: </tspan><tspan class="s">"Bedi Gupta"</tspan><tspan class="p">,</tspan></text>
+    <text y="52" class="ln l3"><tspan dx="22" class="k">"role"</tspan><tspan class="p">: </tspan><tspan class="s">"SDET"</tspan><tspan class="p">,</tspan></text>
+    <text y="78" class="ln l4"><tspan dx="22" class="k">"tests_with"</tspan><tspan class="p">: [</tspan><tspan class="s">"Playwright"</tspan><tspan class="p">, </tspan><tspan class="s">"TypeScript"</tspan><tspan class="p">],</tspan></text>
+    <text y="104" class="ln l5"><tspan dx="22" class="k">"builds_with"</tspan><tspan class="p">: [</tspan><tspan class="s">"Node.js"</tspan><tspan class="p">, </tspan><tspan class="s">"Express"</tspan><tspan class="p">, </tspan><tspan class="s">"PostgreSQL"</tspan><tspan class="p">],</tspan></text>
+    <text y="130" class="ln l6"><tspan dx="22" class="k">"e2e_tests_shipped"</tspan><tspan class="p">: </tspan><tspan class="n">26</tspan><tspan class="p">,</tspan></text>
+    <text y="156" class="ln l7"><tspan dx="22" class="k">"motto"</tspan><tspan class="p">: </tspan><tspan class="s">"build it, then break it on purpose"</tspan><tspan class="p">,</tspan></text>
+    <text y="182" class="ln l8"><tspan dx="22" class="k">"status"</tspan><tspan class="p">: </tspan><tspan class="s">"shipping"</tspan></text>
+    <text y="208" class="ln l9 p">}<tspan class="cur" fill="#ff5a1f">▌</tspan></text>
+  </g>
+
+  <!-- stamp -->
+  <g class="stamp" transform="rotate(-14 770 230)">
+    <rect x="690" y="196" width="160" height="68" rx="8" fill="none" stroke="#c2410c" stroke-width="3"/>
+    <rect x="696" y="202" width="148" height="56" rx="5" fill="none" stroke="#c2410c" stroke-width="1.2"/>
+    <text x="770" y="228" text-anchor="middle" class="ui" font-size="20" font-weight="800" letter-spacing="3" fill="#c2410c">TESTED</text>
+    <text x="770" y="249" text-anchor="middle" class="mono" font-size="11.5" fill="#c2410c">before it shipped</text>
+  </g>
+</svg>

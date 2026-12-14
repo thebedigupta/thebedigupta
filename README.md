@@ -1,56 +1,30 @@
-<div align='center'>
-<img src="https://komarev.com/ghpvc/?username=thebedigupta&style=for-the-badge&color=blue&abbreviated=true" alt="profile view counter"/>
-</div>
+<a href="https://thebedigupta.github.io"><img src="assets/request.svg" alt="GET /v1/me returns 200 OK: Bedi Gupta, SDET. Build it, then break it on purpose." width="100%"/></a>
 
-<img src="https://github.com/user-attachments/assets/777f5da7-3de4-40d0-b753-e38ba4f7588e" alt="Header" style="width: 100%;">
+<p>
+<a href="https://thebedigupta.github.io"><img src="https://img.shields.io/badge/GET-%2Fwebsite-ff5a1f?style=flat-square&labelColor=1b1b1b" alt="Website"/></a>
+<a href="https://www.linkedin.com/in/thebedigupta"><img src="https://img.shields.io/badge/GET-%2Flinkedin-ff5a1f?style=flat-square&labelColor=1b1b1b" alt="LinkedIn"/></a>
+<a href="https://x.com/thebedigupta"><img src="https://img.shields.io/badge/GET-%2Fx-ff5a1f?style=flat-square&labelColor=1b1b1b" alt="X"/></a>
+<a href="https://bedigupta.hashnode.dev"><img src="https://img.shields.io/badge/GET-%2Fblog-ff5a1f?style=flat-square&labelColor=1b1b1b" alt="Hashnode blog"/></a>
+</p>
 
----
+<a href="https://thebedigupta.github.io"><img src="assets/visit.svg" alt="Visit my site: thebedigupta.github.io" width="96%"/></a>
 
-Hey, I'm Bedi 👋
+<sub>📖 This profile is an API. Tap an endpoint to send the request.</sub>
 
-I build full-stack web apps — and I also break them. Intentionally.
+<details open>
+<summary><img src="assets/ep-about.svg" alt="GET /about" width="96%"/></summary>
 
-On the dev side, I work with Node.js, React, and TypeScript to build REST APIs and responsive interfaces. On the automation side, I work with Playwright and CI/CD pipelines to make sure what I build actually holds up. Somewhere in the middle is where I do my best work.
+<img src="assets/about.svg" alt="I test for a living. I build for fun. SDET in India working with Playwright, TypeScript and Node.js. Hacktoberfest 2024 contributor." width="100%"/>
 
-Currently grinding toward **SDET & Full Stack Intern roles in GCCs (2026)** — one project, one commit at a time.
+</details>
 
----
+<details open>
+<summary><img src="assets/ep-metrics.svg" alt="GET /metrics" width="96%"/></summary>
 
-## What I'm actually doing right now
+<img src="assets/metrics.svg" alt="My coding time for the last 7 days from WakaTime: total, daily average, busiest day, time per day and the split by language" width="100%"/>
 
-- 🔧 🎯 Currently automating a full end-to-end e-commerce suite (26 test cases) with my Playwright + POM framework — Phase 2 of a structured SDET roadmap[`js-automation-toolkit`](https://github.com/thebedigupta/js-automation-toolkit)
-- 🎯 Following a structured roadmap to get job-ready as a QA Automation Engineer — currently deep in TypeScript + async fundamentals
-- 🏗️ Two more projects on deck: an API automation suite and a BDD/Cucumber framework
-- 💡 Revisiting full-stack concepts — keeping the dev side sharp while building the QA side up
-
----
-
-## The stack I work with
-
-```
-Languages     TypeScript · JavaScript (ES6+)
-Frontend      React.js · HTML · CSS
-Backend       Node.js · Express.js · REST APIs · JWT
-Databases     MongoDB · PostgreSQL · Firebase
-Testing       Playwright · Postman · Newman
-Architecture  Page Object Model · Data Driven Testing · BDD
-CI/CD         GitHub Actions · Docker · Allure Reports
-Process       Agile · STLC · JIRA
-Tools         Git · GitHub · AWS EC2 · VS Code
-```
-
----
-
-## GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thebedigupta&show_icons=true&theme=dark&hide_border=true&count_private=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thebedigupta&layout=compact&theme=dark&hide_border=true" height="150"/>
-</div>
-
----
-
-## ⏱️ This week I coded
+<details>
+<summary><code>raw response · this week by language</code></summary>
 
 <!--START_SECTION:waka-->
 
@@ -64,21 +38,99 @@ JSON         0 secs                ░░░░░░░░░░░░░░░
 
 <!--END_SECTION:waka-->
 
----
+</details>
 
-## Let's connect
+</details>
 
-<div>
-  <a href="https://www.linkedin.com/in/bedigupta/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://x.com/thebedigupta">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/>
-  </a>
-</div>
+<details open>
+<summary><img src="assets/ep-now.svg" alt="GET /now" width="96%"/></summary>
 
----
+<img src="assets/now.svg" alt="Right now: building REST APIs with Node.js, Express and PostgreSQL; testing APIs from the backend side; one Hashnode post a week; a weekly build journal." width="100%"/>
 
-## Badges
+</details>
+
+<details open>
+<summary><img src="assets/ep-projects.svg" alt="GET /projects" width="96%"/></summary>
+
+<p>
+<a href="https://github.com/thebedigupta/qa-ecommerce-automation-suite"><img src="assets/proj-01.svg" alt="qa-ecommerce-automation-suite" width="48%"/></a>
+<a href="https://github.com/thebedigupta/playwright-pom-framework"><img src="assets/proj-02.svg" alt="playwright-pom-framework" width="48%"/></a>
+</p>
+<p>
+<a href="https://github.com/thebedigupta/playwright-starter"><img src="assets/proj-03.svg" alt="playwright-starter" width="48%"/></a>
+<a href="https://github.com/thebedigupta/js-automation-toolkit"><img src="assets/proj-04.svg" alt="js-automation-toolkit" width="48%"/></a>
+</p>
+<p>
+<a href="https://github.com/thebedigupta/100-days-of-fullstack-dsa"><img src="assets/proj-05.svg" alt="100-days-of-fullstack-dsa" width="48%"/></a>
+<a href="https://github.com/thebedigupta/gym_logger"><img src="assets/proj-06.svg" alt="gym_logger" width="48%"/></a>
+</p>
+
+</details>
+
+<details open>
+<summary><img src="assets/ep-posts.svg" alt="GET /posts" width="96%"/></summary>
+
+<!-- BLOG-POST-LIST:START -->
+- 📝 [The Hacktoberfest experience: code, collaborate, celebrate](https://bedigupta.hashnode.dev/hacktoberfest2024-experience)
+- 📝 [Ubuntu package management made easy](https://bedigupta.hashnode.dev/ubuntu-package-management-made-easy-install-and-remove-anything)
+- 📝 [Git and GitHub essentials, part 1: the foundation](https://bedigupta.hashnode.dev/git-github-essentials-part-1-the-foundation)
+- 📝 [Mastering HTML in one week: my journey](https://bedigupta.hashnode.dev/mastering-html-in-just-one-week-my-journey-to-proficiency)
+<!-- BLOG-POST-LIST:END -->
+
+<sub>`Cache-Control: refreshed every 6 hours` · <a href="https://bedigupta.hashnode.dev">all posts</a></sub>
+
+</details>
+
+<details open>
+<summary><img src="assets/ep-stack.svg" alt="GET /stack" width="96%"/></summary>
+
+<img src="assets/stack.svg" alt="My stack as a periodic table: backend, data, testing, language, frontend, CI and cloud, process" width="100%"/>
+
+</details>
+
+<details>
+<summary><img src="assets/ep-history.svg" alt="GET /history" width="96%"/></summary>
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'git0':'#ff5a1f','git1':'#7a3e9d','git2':'#1f9d5a','gitBranchLabel0':'#ffffff','gitBranchLabel1':'#ffffff','gitBranchLabel2':'#ffffff','commitLabelFontSize':'13px'}}}%%
+gitGraph
+  commit id: "2023: start writing"
+  commit id: "2024: Hacktoberfest"
+  branch javascript
+  commit id: "2025: JS in public"
+  commit id: "2026: MERN + DSA"
+  checkout main
+  merge javascript
+  branch testing
+  commit id: "Apr 2026: pick testing"
+  commit id: "Jul 2026: 26-test suite"
+  checkout main
+  merge testing
+  commit id: "now: test a live product"
+  commit id: "building APIs" type: HIGHLIGHT
+```
+
+</details>
+
+<details>
+<summary><img src="assets/ep-principles.svg" alt="GET /principles" width="96%"/></summary>
+
+<img src="assets/principles.svg" alt="How I work: know why it fails, reliable everywhere, own the judgement. Never: works on my machine." width="100%"/>
+
+</details>
+
+<details>
+<summary><img src="assets/ep-status.svg" alt="GET /status" width="96%"/></summary>
+
+<img src="assets/status.svg" alt="All systems operational: 98.14% pass rate over 108 runs, 26 end-to-end tests, Chromium, Firefox and WebKit, 1,270 contributions in the past year" width="100%"/>
+
+</details>
+
+<details>
+<summary><img src="assets/ep-badges.svg" alt="GET /badges" width="96%"/></summary>
 
 [![Holopin badges](https://holopin.me/thebedigupta)](https://holopin.io/@thebedigupta)
+
+</details>
+
+<sub>`200 OK` · `Connection: keep-alive` · more at <a href="https://thebedigupta.github.io">thebedigupta.github.io</a></sub>

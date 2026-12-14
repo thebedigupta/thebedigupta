@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="270" viewBox="0 0 860 270" role="img" aria-label="Status page. All systems operational. Test pass rate 98.14 percent over 108 runs. 26 end-to-end tests. Browsers covered: Chromium, Firefox, WebKit. 1,270 GitHub contributions in the past year.">
+  <defs><style>
+    .m{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+    .u{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .fill{transform-origin:0 0;transform:scaleX(0);animation:grow 1.6s cubic-bezier(.2,.8,.2,1) .4s forwards}
+    .row{opacity:0;animation:in .4s ease forwards}.a{animation-delay:.2s}.b{animation-delay:.5s}.c{animation-delay:.8s}.d{animation-delay:1.1s}
+    .beat{animation:beat 1.4s ease-in-out infinite}
+    @keyframes grow{to{transform:scaleX(1)}}
+    @keyframes in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+    @keyframes beat{0%,100%{opacity:1}50%{opacity:.3}}
+    @media (prefers-reduced-motion:reduce){.fill{transform:none;animation:none}.row{opacity:1;animation:none}.beat{animation:none}}
+  </style></defs>
+  <rect x="1" y="1" width="858" height="268" rx="12" fill="#141414" stroke="#2c2c2c"/>
+  <rect x="1" y="1" width="858" height="54" rx="12" fill="#163b26"/><rect x="1" y="40" width="858" height="15" fill="#163b26"/>
+  <circle class="beat" cx="30" cy="28" r="7" fill="#4ade80"/>
+  <text x="48" y="34" class="u" font-size="17" font-weight="700" fill="#e7fbe9">All systems operational</text>
+  <text x="836" y="33" text-anchor="end" class="m" font-size="12.5" fill="#9fd8ae">status.bedi · checked on every push</text>
+
+  <g class="row a" transform="translate(24,84)">
+    <text class="u" font-size="15" font-weight="600" fill="#f6f1e7">Test suite pass rate</text>
+    <text x="812" text-anchor="end" class="m" font-size="15" font-weight="700" fill="#4ade80">98.14%</text>
+    <rect y="12" width="812" height="10" rx="5" fill="#2a2a2a"/>
+    <rect class="fill" y="12" width="796.9" height="10" rx="5" fill="#4ade80"/>
+    <text y="40" class="m" font-size="11.5" fill="#8f8a83">over 108 runs on a fresh machine</text>
+  </g>
+  <g class="row b" transform="translate(24,148)">
+    <text class="u" font-size="15" font-weight="600" fill="#f6f1e7">End-to-end tests</text>
+    <text x="812" text-anchor="end" class="m" font-size="15" font-weight="700" fill="#f6f1e7">26 <tspan fill="#4ade80">● operational</tspan></text>
+  </g>
+  <g class="row c" transform="translate(24,186)">
+    <text class="u" font-size="15" font-weight="600" fill="#f6f1e7">Browsers</text>
+    <text x="812" text-anchor="end" class="m" font-size="14" fill="#f6f1e7"><tspan fill="#4ade80">●</tspan> Chromium  <tspan fill="#4ade80">●</tspan> Firefox  <tspan fill="#4ade80">●</tspan> WebKit</text>
+  </g>
+  <g class="row d" transform="translate(24,224)">
+    <text class="u" font-size="15" font-weight="600" fill="#f6f1e7">Contributions, past year</text>
+    <text x="812" text-anchor="end" class="m" font-size="15" font-weight="700" fill="#ff8a4c">1,270 and counting</text>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="52" viewBox="0 0 860 52" role="img" aria-label="GET /badges: Hacktoberfest and other badges I have earned">
+<defs><style>.m{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}.u{font-family:'Segoe UI',Ubuntu,Arial,sans-serif}
+.dot{animation:p 2s ease-in-out 1.2s infinite}@keyframes p{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.dot{animation:none}}</style></defs>
+<rect x="1" y="1" width="858" height="50" rx="9" fill="#fbf3e8" stroke="#ff5a1f" stroke-opacity=".55"/>
+<rect x="10" y="11" width="58" height="30" rx="6" fill="#ff5a1f"/><text x="39" y="31" text-anchor="middle" class="m" font-size="14" font-weight="700" fill="#fff">GET</text>
+<text x="84" y="32" class="m" font-size="17" font-weight="700" fill="#1b1b1b">/badges</text>
+<text x="170" y="31.5" class="u" font-size="14.5" fill="#6b6257">Hacktoberfest and other badges I have earned</text>
+<circle class="dot" cx="770" cy="26" r="4.5" fill="#1f9d5a"/><text x="782" y="31" class="m" font-size="13.5" font-weight="700" fill="#1f7a4d">200</text>
+<text x="842" y="31" text-anchor="end" class="m" font-size="14" fill="#c2410c">▾</text>
+</svg>

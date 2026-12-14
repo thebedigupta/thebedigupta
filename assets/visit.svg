@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="64" viewBox="0 0 860 64" role="img" aria-label="Visit my site: thebedigupta.github.io">
+  <defs><style>
+    .m{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+    .u{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .arr{animation:nudge 1.4s ease-in-out infinite}
+    .shine{animation:shine 3.5s ease-in-out infinite}
+    @keyframes nudge{50%{transform:translateX(6px)}}
+    @keyframes shine{0%{transform:translateX(-200px)}60%,100%{transform:translateX(1000px)}}
+    @media (prefers-reduced-motion:reduce){.arr,.shine{animation:none}}
+  </style>
+  <clipPath id="c"><rect x="2" y="2" width="856" height="60" rx="12"/></clipPath>
+  <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+  <rect x="2" y="2" width="856" height="60" rx="12" fill="#ff5a1f" stroke="#1b1b1b" stroke-width="3"/>
+  <g clip-path="url(#c)"><rect class="shine" x="0" y="0" width="140" height="64" fill="url(#g)"/></g>
+  <text x="26" y="39" class="m" font-size="14" fill="#fff3ea">302 Found · Location:</text>
+  <text x="222" y="39.5" class="m" font-size="16" font-weight="700" fill="#fff">thebedigupta.github.io</text>
+  <text x="790" y="40" text-anchor="end" class="u" font-size="18" font-weight="800" fill="#1b1b1b">Visit my site</text>
+  <text class="arr u" x="806" y="41" font-size="22" font-weight="800" fill="#1b1b1b">→</text>
+</svg>
